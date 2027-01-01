@@ -1,0 +1,5 @@
+# Block Adsbot
+User-agent: AdsBot-Google
+Disallow: /
+
+Sitemap: https://www.oliverhudson.co.uk/sitemap.xml
